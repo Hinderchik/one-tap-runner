@@ -1,4 +1,4 @@
-﻿// One-Tap Code Runner & AI Fixer for XunCode 1.3.0
+// One-Tap Code Runner & AI Fixer for XunCode 1.3.0
 // Uses real Rust PTY terminal (terminal.create/send). No host-exec for running user code.
 
 exports.activate = (ctx) => {
@@ -135,6 +135,9 @@ exports.activate = (ctx) => {
 
   const sendToTerminal = async (cmd) => {
     await ensureTerminal();
+    if (!terminal || typeof terminal.send !== 'function') {
+      throw new Error('Terminal API недоступен в этом окружении плагина');
+    }
     await terminal.send(cmd.endsWith('\n') ? cmd : (cmd + '\n'));
   };
 

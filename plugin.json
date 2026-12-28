@@ -1,7 +1,7 @@
-﻿{
+{
   "id": "com.xuncode.one_tap_runner",
   "name": "One-Tap Code Runner & AI Fixer",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "XunCode",
   "description": "Запуск текущего файла в один тап (▶ Run) через реальный Rust PTY терминал: авто-определение языка, лог, перехват ошибок и AI-исправление прямо в редакторе. Плюс установка языков через PTY.",
   "main": "main.js",
